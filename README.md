@@ -50,4 +50,11 @@ More infos on [GitHub Docs](https://docs.github.com/en/free-pro-team@latest/acti
 All of these are compatible with Norm version 2 and 3.
 
 ## Stargazers over time
-[![Stargazers over time](https://starchart.cc/alexandregv/norminette-action.svg?variant=adaptive)](https://starchart.cc/alexandregv/norminette-action)
+
+<a href="https://www.star-history.com/?repos=alexandregv%2Fnorminette-action&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alexandregv/norminette-action&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alexandregv/norminette-action&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alexandregv/norminette-action&type=date&legend=bottom-right" />
+ </picture>
+</a>
